@@ -1,0 +1,2 @@
+# 10komutlardizisi
+komutlardizisikomutlardizisighljkhuluıhı
